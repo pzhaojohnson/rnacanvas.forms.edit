@@ -10,7 +10,7 @@ export class StrungElementsReanchorButton {
   constructor(targetApp: App) {
     this.#targetApp = targetApp;
 
-    this.domNode.style.marginTop = '15px';
+    this.domNode.style.marginTop = '16px';
 
     targetApp.selectedStrungElements.addEventListener('change', () => {
       document.body.contains(this.domNode) ? this.refresh() : {};
