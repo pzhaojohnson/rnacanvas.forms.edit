@@ -64,6 +64,8 @@ import { StrungElementsLineXField } from './StrungElementsLineXField';
 
 import { StrungElementsDisplacementSection } from './StrungElementsDisplacementSection';
 
+import { StrungElementsReanchorButton } from './StrungElementsReanchorButton';
+
 export class StrungElementsSection {
   readonly domNode = document.createElement('div');
 
@@ -195,6 +197,8 @@ class LowerContent {
 
   readonly #displacementSection;
 
+  readonly #reanchorButton;
+
   constructor(targetApp: App) {
     this.#targetApp = targetApp;
 
@@ -298,6 +302,9 @@ class LowerContent {
 
     this.#displacementSection = new StrungElementsDisplacementSection(targetApp);
     this.domNode.append(this.#displacementSection.domNode);
+
+    this.#reanchorButton = new StrungElementsReanchorButton(targetApp);
+    this.domNode.append(this.#reanchorButton.domNode);
   }
 
   show(): void {
@@ -364,6 +371,7 @@ class LowerContent {
       this.#textContentField,
       this.#lineXField,
       this.#displacementSection,
+      this.#reanchorButton,
     ];
   }
 }

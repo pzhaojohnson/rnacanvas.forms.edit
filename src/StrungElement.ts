@@ -12,6 +12,8 @@ export interface StrungText {
 
   displacementX: number;
   displacementY: number;
+
+  reanchor(): void;
 }
 
 export interface StrungCircle {
@@ -26,6 +28,8 @@ export interface StrungCircle {
 
   displacementX: number;
   displacementY: number;
+
+  reanchor(): void;
 }
 
 export interface StrungRectangle {
@@ -47,6 +51,8 @@ export interface StrungRectangle {
 
   displacementX: number;
   displacementY: number;
+
+  reanchor(): void;
 }
 
 export interface StrungTriangle {
@@ -68,6 +74,8 @@ export interface StrungTriangle {
 
   displacementX: number;
   displacementY: number;
+
+  reanchor(): void;
 }
 
 export type StrungElement = (
